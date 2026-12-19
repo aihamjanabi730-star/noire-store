@@ -25,13 +25,13 @@
         <div class="category">
             <h3>MEN</h3>
             <p>Timeless menswear.</p>
-            <button>Explore Men</button>
+            <a class="category-link" href="#men">Explore Men</a>
         </div>
 
         <div class="category">
             <h3>WOMEN</h3>
             <p>Effortless elegance.</p>
-            <button>Explore Women</button>
+            <a class="category-link" href="#women">Explore Women</a>
         </div>
 
     </div>
