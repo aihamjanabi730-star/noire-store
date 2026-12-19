@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+<title id="title">NOIRÉ — The Quiet Luxury Edit</title><desc id="desc">Editorial fashion illustration featuring timeless menswear and womenswear in warm neutral tones.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#eee6da"/><stop offset="1" stop-color="#d4c7b6"/></linearGradient>
+ <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#b6a58e"/><stop offset="1" stop-color="#796b5a"/></linearGradient>
+ <linearGradient id="dress" x2="1" y2="1"><stop stop-color="#f5f0e8"/><stop offset="1" stop-color="#c9bca9"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+ </defs>
+<rect width="900" height="1200" fill="url(#bg)"/>
+<path d="M0 830 Q230 760 450 825 T900 810 V1200 H0Z" fill="#c8bba9" opacity=".5"/>
+<text x="450" y="100" text-anchor="middle" font-family="Georgia,serif" font-size="66" letter-spacing="18" fill="#302820">NOIRÉ</text>
+<text x="450" y="145" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="7" fill="#716456">THE QUIET LUXURY EDIT</text>
+<path d="M450 180V1040" stroke="#8c8174" opacity=".35"/>
+<text x="225" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" letter-spacing="8" fill="#51463b">MENSWEAR</text>
+<text x="675" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" letter-spacing="8" fill="#51463b">WOMENSWEAR</text>
+<!-- left figure shadow and head -->
+<ellipse cx="225" cy="1010" rx="130" ry="22" fill="#55483b" opacity=".2" filter="url(#shadow)"/>
+<ellipse cx="225" cy="300" rx="58" ry="72" fill="#9a7964"/>
+<path d="M166 294 Q169 220 230 224 Q285 230 284 300 Q255 267 220 268 Q194 284 166 294" fill="#3d342d"/>
+<path d="M130 420 Q150 372 190 370 L260 370 Q300 380 320 430 L350 720 L315 755 L300 1040 L245 1040 L225 780 L205 1040 L150 1040 L145 750 L105 720Z" fill="url(#coat)"/>
+<path d="M190 372 L225 470 L260 372 L280 405 L250 610 L225 650 L200 610 L170 405Z" fill="#e9e0d4"/>
+<path d="M225 470V770" stroke="#6b5d4e" stroke-width="3" opacity=".55"/>
+<path d="M160 760H290" stroke="#5f5143" stroke-width="4" opacity=".5"/>
+<!-- right figure -->
+<ellipse cx="675" cy="1010" rx="132" ry="22" fill="#55483b" opacity=".2" filter="url(#shadow)"/>
+<ellipse cx="675" cy="300" rx="57" ry="72" fill="#bd967c"/>
+<path d="M617 294 Q616 220 676 224 Q736 230 735 300 Q704 260 673 270 Q643 280 617 294" fill="#4b3c32"/>
+<path d="M580 410 Q605 370 643 372 L707 372 Q745 382 770 420 L795 690 Q755 735 738 800 L750 1040 L610 1040 L620 800 Q595 735 555 690Z" fill="url(#dress)"/>
+<path d="M643 372 L675 465 L707 372 L730 410 L705 600 L675 665 L645 600 L620 410Z" fill="#a99a87"/>
+<path d="M675 465V830" stroke="#a89a87" stroke-width="3" opacity=".65"/>
+<path d="M610 800 Q675 850 740 800" fill="none" stroke="#b3a38f" stroke-width="3"/>
+<text x="450" y="1100" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-style="italic" fill="#40372e">Elegance in every detail.</text>
+<text x="450" y="1145" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="5" fill="#716456">TIMELESS · REFINED · NOIRÉ</text>
+</svg>
