@@ -1,22 +1,46 @@
-/* NOIRÉ — Luxury Fashion Store */
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#F5F0E8;color:#302820;font-family:Georgia,serif;text-align:center}
-h1{font-size:48px;letter-spacing:12px;margin-top:100px;font-weight:normal}
-p{font-size:16px;letter-spacing:2px;margin-top:20px}
-h2{margin-top:100px;font-size:28px;font-weight:normal;letter-spacing:3px}
-button{margin-top:35px;padding:16px 40px;background:#302820;color:#F5F0E8;border:0;font-size:13px;letter-spacing:3px;cursor:pointer}
-button:hover{background:#C5B8A5;color:#302820}
-.products,.categories{margin:100px auto;padding:30px 20px;max-width:1100px}
-.products h2,.categories h2{margin-bottom:50px}
-.product{background:#EEE7DC;padding:25px 20px;margin:25px auto;max-width:350px}
-.product-image{display:block;width:100%;height:300px;object-fit:contain;background:#E2D8C9}
-.product h3{margin-top:25px;font-size:18px;font-weight:normal;letter-spacing:1px;color:#302820}
-.product p{margin-top:12px;font-size:14px}
-h1,h2,h3{font-family:Georgia,serif;font-weight:normal}
-.category-container{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
-.category{background:#E8DFD2;padding:65px 25px;width:100%;max-width:400px}
-.category h3{font-size:32px;letter-spacing:6px}
-.category p{margin:20px 0;color:#766858}
-.category-link{display:inline-block;margin-top:15px;padding:16px 35px;background:#302820;color:#F5F0E8;text-decoration:none;font-size:13px;letter-spacing:2px;transition:.3s}
-.category-link:hover{background:#C5B8A5;color:#302820}
-.lookbook-image{display:block;width:90%;max-width:1100px;height:auto;margin:45px auto;object-fit:cover}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap');
+:root{--ink:#28231e;--paper:#f7f4ee;--sand:#e9e1d5;--muted:#887e70;--line:#d8d0c4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;text-align:left}
+a{color:inherit}
+.site-header{height:82px;padding:0 clamp(22px,6vw,88px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(247,244,238,.96);position:sticky;top:0;z-index:10}
+.wordmark{font-family:'Playfair Display',Georgia,serif;font-size:27px;letter-spacing:.28em;text-decoration:none}
+.site-header nav{display:flex;gap:34px}
+.site-header nav a,.header-link,.site-footer>a:last-child{font-size:10px;letter-spacing:.2em;text-decoration:none}
+.site-header nav a{text-decoration:none}
+.site-header nav a:hover,.header-link:hover{opacity:.55}
+.hero{padding:68px 22px 76px;text-align:center}
+.eyebrow{font-size:10px;letter-spacing:.26em;color:var(--muted);margin:0 0 22px}
+h1,h2,h3,.wordmark{font-family:'Playfair Display',Georgia,serif;font-weight:400}
+.hero h1{font-size:clamp(54px,10vw,112px);letter-spacing:.23em;margin:0 0 12px;padding-left:.23em}
+.hero-copy{font-size:13px;line-height:2;letter-spacing:.08em;color:#756b60;margin:0 auto 28px}
+.hero-image-wrap{max-width:1120px;margin:0 auto 30px;background:var(--sand);padding:10px}
+.lookbook-image{display:block;width:100%;height:auto;max-height:650px;object-fit:cover;margin:0 auto}
+.primary-link{display:inline-flex;gap:22px;align-items:center;background:var(--ink);color:var(--paper);padding:17px 25px;font-size:10px;letter-spacing:.2em;text-decoration:none;transition:background .2s}
+.primary-link:hover,.category-link:hover{background:#756b60}
+.categories,.products{max-width:1200px;margin:0 auto;padding:76px clamp(20px,5vw,64px)}
+.categories{text-align:center;border-top:1px solid var(--line)}
+.categories h2,.products h2{font-size:clamp(30px,4vw,46px);letter-spacing:.02em;margin:0 0 38px}
+.category-container{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.category{min-height:245px;background:var(--sand);padding:48px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.category h3{font-size:30px;letter-spacing:.18em;margin:0}
+.category p{font-size:12px;letter-spacing:.08em;color:var(--muted);margin:14px 0 20px}
+.category-link{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 22px;font-size:9px;letter-spacing:.2em;text-decoration:none;transition:background .2s}
+.products{border-top:1px solid var(--line);text-align:center}
+.products>.eyebrow{margin-bottom:14px}
+.products h2{margin-bottom:42px}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;row-gap:12px}
+.products>h2,.products>.eyebrow{grid-column:1/-1}
+.product{background:transparent;padding:0 0 25px;margin:0;max-width:none;text-align:left}
+.product-art{width:100%;height:auto;aspect-ratio:4/4.6;overflow:hidden;background:var(--sand)}
+.product-art svg{display:block;width:100%;height:100%;transition:transform .5s}
+.product:hover .product-art svg{transform:scale(1.035)}
+.product h3{font-size:20px;letter-spacing:.01em;margin:18px 0 7px}
+.product p{font-size:12px;letter-spacing:.08em;color:var(--muted);margin:0}
+.site-footer{border-top:1px solid var(--line);padding:35px clamp(22px,6vw,88px);display:flex;align-items:center;justify-content:space-between;gap:18px}
+.site-footer .wordmark{font-size:21px}
+.site-footer p{font-size:9px;letter-spacing:.2em;color:var(--muted)}
+.site-footer>a:last-child{font-size:9px}
+@media(max-width:620px){.site-header{height:68px;padding:0 18px}.wordmark{font-size:21px}.site-header nav{gap:15px}.site-header nav a,.header-link{font-size:8px;letter-spacing:.12em}.header-link{display:none}.hero{padding:48px 14px 55px}.hero-image-wrap{padding:5px}.categories,.products{padding:55px 16px}.category-container{grid-template-columns:1fr;gap:12px}.category{min-height:190px}.products{column-gap:12px}.product-art{aspect-ratio:4/5}.product h3{font-size:16px}.product p{font-size:11px}.site-footer{padding:28px 18px;flex-wrap:wrap}.site-footer p{order:3;width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
