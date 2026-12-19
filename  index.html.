@@ -11,7 +11,11 @@
 
     <h1>NOIRÉ</h1>
     <p>Elegance in every detail.</p>
-
+<img
+    src="images/noire-lookbook.png"
+    alt="NOIRÉ Fashion Lookbook"
+    class="lookbook-image"
+>
     <h2>Discover Our Collection</h2>
     <p>Modern fashion. Timeless style.</p>
 
