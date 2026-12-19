@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRÉ | Fashion Store</title>
+</head>
+<body>
+
+    <h1>NOIRÉ</h1>
+    <p>Elegance in every detail.</p>
+
+    <h2>Discover Our Collection</h2>
+    <p>Modern fashion. Timeless style.</p>
+
+    <button>Explore Collection</button>
+
+</body>
+</html>
