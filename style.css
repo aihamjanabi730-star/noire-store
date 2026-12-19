@@ -97,3 +97,40 @@ button:hover {
     margin-top: 12px;
     font-size: 14px;
 }
+
+/* NOIRÉ — Old Money & Quiet Luxury */
+
+body {
+    background-color: #F5F0E8;
+    color: #302820;
+}
+
+button {
+    background-color: #302820;
+    color: #F5F0E8;
+}
+
+button:hover {
+    background-color: #C5B8A5;
+    color: #302820;
+}
+
+.product {
+    background-color: #EEE7DC;
+}
+
+.product-image {
+    background-color: #E2D8C9;
+    color: #766858;
+}
+
+.product h3 {
+    color: #302820;
+}
+
+/* Elegant typography */
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
