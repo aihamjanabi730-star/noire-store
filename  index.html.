@@ -37,27 +37,39 @@
     </div>
 </section>
 
-<section class="products">
-    <h2>Our Collection</h2>
+
+<section class="products" id="men">
+    <h2>MEN'S COLLECTION</h2>
 
     <div class="product">
         <div class="product-image">01</div>
-        <h3>Essential Black Shirt</h3>
-        <p>25,000 IQD</p>
+        <h3>Classic Knit Polo</h3>
+        <p>35,000 IQD</p>
     </div>
 
     <div class="product">
         <div class="product-image">02</div>
-        <h3>Classic Oversized Hoodie</h3>
-        <p>45,000 IQD</p>
+        <h3>Tailored Trousers</h3>
+        <p>40,000 IQD</p>
     </div>
+</section>
+
+<section class="products" id="women">
+    <h2>WOMEN'S COLLECTION</h2>
 
     <div class="product">
         <div class="product-image">03</div>
-        <h3>Minimalist Trousers</h3>
-        <p>35,000 IQD</p>
+        <h3>Elegant Knit Top</h3>
+        <p>30,000 IQD</p>
+    </div>
+
+    <div class="product">
+        <div class="product-image">04</div>
+        <h3>Classic Long Coat</h3>
+        <p>65,000 IQD</p>
     </div>
 </section>
+
 
 
 </body>
