@@ -174,3 +174,22 @@ h1, h2, h3 {
 .category button {
     margin-top: 15px;
 }
+
+/* Category Navigation Links */
+
+.category-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 16px 35px;
+    background: #302820;
+    color: #F5F0E8;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.category-link:hover {
+    background: #C5B8A5;
+    color: #302820;
+}
