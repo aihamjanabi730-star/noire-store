@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NOIRÉ | Fashion Store</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.products>h2{grid-column:1/-1}
+.product{width:100%;max-width:none;margin:0}
+.product-art{display:block;width:100%;height:300px;background:#e2d8c9}
+.product-art svg{width:100%;height:100%;display:block}
+</style>
 </head>
 <body>
 <h1>NOIRÉ</h1>
@@ -12,7 +19,7 @@
 <img src="noire-lookbook.svg" alt="NOIRÉ Fashion Lookbook" class="lookbook-image">
 <h2>Discover Our Collection</h2>
 <p>Modern fashion. Timeless style.</p>
-<button>Explore Collection</button>
+<button onclick="document.getElementById('men').scrollIntoView({behavior:'smooth'})">Explore Collection</button>
 <section class="categories">
 <h2>Explore NOIRÉ</h2>
 <div class="category-container">
@@ -22,13 +29,25 @@
 </section>
 <section class="products" id="men">
 <h2>MEN'S COLLECTION</h2>
-<div class="product"><img class="product-image" src="images/classic-knit-polo.svg" alt="Classic Knit Polo"><h3>Classic Knit Polo</h3><p>35,000 IQD</p></div>
-<div class="product"><img class="product-image" src="images/tailored-trousers.svg" alt="Tailored Trousers"><h3>Tailored Trousers</h3><p>40,000 IQD</p></div>
+<div class="product">
+<div class="product-art"><svg viewBox="0 0 400 440" role="img" aria-label="Illustration of a taupe knit polo"><rect width="400" height="440" fill="#e8dfd2"/><circle cx="200" cy="190" r="145" fill="#f1eadf"/><path d="M125 92 172 68 200 94 228 68 275 92 330 155 285 205 254 176 268 340 132 340 146 176 115 205 70 155Z" fill="#8b7965"/><path d="m172 68 28 26 28-26-15 75-13 15-13-15Z" fill="#d8cbbb"/><path d="M200 158v166" stroke="#c2b19d" stroke-width="4"/><text x="200" y="395" text-anchor="middle" fill="#514538" font-family="Georgia" font-size="18" letter-spacing="4">NOIRÉ · 01</text></svg></div>
+<h3>Classic Knit Polo</h3><p>35,000 IQD</p>
+</div>
+<div class="product">
+<div class="product-art"><svg viewBox="0 0 400 440" role="img" aria-label="Illustration of tailored trousers"><rect width="400" height="440" fill="#e8dfd2"/><circle cx="200" cy="190" r="145" fill="#f1eadf"/><path d="M140 80h120l-8 90-20 170h-55l10-155-25 155h-55l25-170Z" fill="#62594e"/><path d="M140 80h120l-4 45H144Z" fill="#786d60"/><path d="M200 88v82" stroke="#b8aa98" stroke-width="3"/><text x="200" y="395" text-anchor="middle" fill="#514538" font-family="Georgia" font-size="18" letter-spacing="4">NOIRÉ · 02</text></svg></div>
+<h3>Tailored Trousers</h3><p>40,000 IQD</p>
+</div>
 </section>
 <section class="products" id="women">
 <h2>WOMEN'S COLLECTION</h2>
-<div class="product"><img class="product-image" src="images/elegant-knit-top.svg" alt="Elegant Knit Top"><h3>Elegant Knit Top</h3><p>30,000 IQD</p></div>
-<div class="product"><img class="product-image" src="images/classic-long-coat.svg" alt="Classic Long Coat"><h3>Classic Long Coat</h3><p>65,000 IQD</p></div>
+<div class="product">
+<div class="product-art"><svg viewBox="0 0 400 440" role="img" aria-label="Illustration of an elegant knit top"><rect width="400" height="440" fill="#e8dfd2"/><circle cx="200" cy="190" r="145" fill="#f1eadf"/><path d="m130 105 42-35q28 36 56 0l42 35 55 70-45 42-31-35 16 158H135l16-158-31 35-45-42Z" fill="#c2b49f"/><path d="M172 70q28 70 56 0" fill="none" stroke="#8c7c69" stroke-width="6"/><path d="M150 210h100m-94 22h88m-82 22h76" stroke="#d8cbbb" stroke-width="3"/><text x="200" y="395" text-anchor="middle" fill="#514538" font-family="Georgia" font-size="18" letter-spacing="4">NOIRÉ · 03</text></svg></div>
+<h3>Elegant Knit Top</h3><p>30,000 IQD</p>
+</div>
+<div class="product">
+<div class="product-art"><svg viewBox="0 0 400 440" role="img" aria-label="Illustration of a classic long coat"><rect width="400" height="440" fill="#e8dfd2"/><circle cx="200" cy="190" r="145" fill="#f1eadf"/><path d="m140 78 40-18 20 38 20-38 40 18 45 78-35 50-28-32 20 166H138l20-166-28 32-35-50Z" fill="#a49480"/><path d="m180 60 20 38 20-38 8 110-28 30-28-30Z" fill="#e8dfd2"/><path d="M200 200v120m-45-75h90" stroke="#746655" stroke-width="3"/><text x="200" y="395" text-anchor="middle" fill="#514538" font-family="Georgia" font-size="18" letter-spacing="4">NOIRÉ · 04</text></svg></div>
+<h3>Classic Long Coat</h3><p>65,000 IQD</p>
+</div>
 </section>
 </body>
 </html>
