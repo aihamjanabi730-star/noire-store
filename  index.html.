@@ -17,5 +17,28 @@
 
     <button>Explore Collection</button>
 
+<section class="products">
+    <h2>Our Collection</h2>
+
+    <div class="product">
+        <div class="product-image">01</div>
+        <h3>Essential Black Shirt</h3>
+        <p>25,000 IQD</p>
+    </div>
+
+    <div class="product">
+        <div class="product-image">02</div>
+        <h3>Classic Oversized Hoodie</h3>
+        <p>45,000 IQD</p>
+    </div>
+
+    <div class="product">
+        <div class="product-image">03</div>
+        <h3>Minimalist Trousers</h3>
+        <p>35,000 IQD</p>
+    </div>
+</section>
+
+
 </body>
 </html>
